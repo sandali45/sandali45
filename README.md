@@ -49,7 +49,7 @@ NSBM Green University | October 2022 – December 2026
 
 <h3>🚀 Featured Projects</h3>
 
-<h4>1. Adaptive Data Prioritization Framework for CNN Training</h4>
+<h4> Adaptive Data Prioritization Framework for CNN Training</h4>
 
 <strong>Final Year Research Project</strong><br>
 
