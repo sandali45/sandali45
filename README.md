@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.gif" alt="Banner" width="60%" />
+  <img src="banner.gif" alt="Banner" width="100%" height ="50%" />
 </p>
 <head>
   <meta name="google-site-verification" content="l50Ld6b6I62IgntsSoqWSoLY-4Ywhf37ak-KfF95uTA" />
