@@ -103,22 +103,12 @@ NSBM Green University | October 2022 – December 2026
 
 [![Tools](https://skillicons.dev/icons?i=git,github,aws,azure,vscode,pycharm,docker,postman,arduino,figma,flutter,notion,pycharm,unity,visualstudio,)](https://skillicons.dev)
 
-
 ---
 
 <h3>📚 Publications & Conference Presentations</h3>
 
 - Published research and delivered oral presentations at **ICACT 2026** and **NSRSIT 2026**, NSBM Green University.
-
 ---
-
-<h3>📜 Certifications & Learning</h3>
-
-- **IBM AI Engineering Professional Certificate** – Coursera *(In Progress)*
-- **Machine Learning with Python** – IBM / Coursera *(Completed)*
-
----
-
 <h3>🙋 About Me</h3>
 
 🌱 Always learning and exploring new technologies, especially in Data, AI, and Machine Learning.<br>
