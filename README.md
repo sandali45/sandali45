@@ -104,7 +104,6 @@ NSBM Green University | October 2022 – December 2026
 [![Tools](https://skillicons.dev/icons?i=git,github,aws,azure,vscode,pycharm,docker,postman,arduino,figma,flutter,notion,pycharm,unity,visualstudio,)](https://skillicons.dev)
 
 ---
-
 <h3>📚 Publications & Conference Presentations</h3>
 
 - Published research and delivered oral presentations at **ICACT 2026** and **NSRSIT 2026**, NSBM Green University.
