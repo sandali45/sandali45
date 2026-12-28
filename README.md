@@ -6,7 +6,7 @@
 
 </div>
 
-<p align="center">
+<p align="leftalign">
   <strong>
     Computer Science graduate with First Class Honours (GPA: 3.92/4.00) from NSBM Green University.
     Interested in Data Analytics, Data Engineering, Artificial Intelligence, and building practical technology solutions.
