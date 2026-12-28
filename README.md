@@ -44,20 +44,6 @@ NSBM Green University | October 2022 – December 2026
 
 ---
 
-<h3>💼 Professional Experience</h3>
-
-<strong>Software Engineer Intern | ITX Digital Services (Pvt) Ltd</strong><br>
-February 2026 – August 2026
-
-- Worked with PostgreSQL and SQL for relational database operations.
-- Developed REST APIs using Node.js and JavaScript.
-- Implemented notification workflows and scheduled background tasks using Redis and BullMQ.
-- Handled queue management, delayed execution, and error handling.
-- Performed API testing, database validation, and debugging.
-- Gained exposure to AWS cloud concepts.
-
----
-
 <h3>🚀 Featured Projects</h3>
 
 <h4>1. Adaptive Data Prioritization Framework for CNN Training</h4>
@@ -74,31 +60,6 @@ February 2026 – August 2026
 - Evaluated robustness using Gaussian noise, salt-and-pepper noise, and blur.
 - Outperformed the baseline across all 11 test settings, with gains of up to 1.36 percentage points.
 - Conducted ablation studies to evaluate framework components.
-
-<h4>2. Forensic Handwritten Text Recognition (FHR) Prototype</h4>
-
-<strong>Applied Case Study</strong><br>
-
-<img src="https://img.shields.io/badge/Python-8B7CF6?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/PyTorch-A78BFA?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/OpenCV-9B8AEF?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
-<img src="https://img.shields.io/badge/Flask-CBBDF2?style=flat-square" alt="Flask"/>
-
-- Developed a line-level handwritten text recognition model using the IAM dataset.
-- Achieved a **10.11% Character Error Rate (CER)** on the test dataset.
-- Built a Flask prototype with attention visualization, confidence scores, and Top-3 transcription results.
-- Implemented PDF report generation and audit logging.
-- Achieved a **10/10 pass rate** across functional tests.
-
-<h4>3. PastelPages Digital Scrapbook</h4>
-
-<a href="https://github.com/sandali45/PastelPages" target="_blank">
-  <img src="https://img.shields.io/badge/View_Project-CBBDF2?style=for-the-badge&logo=github&logoColor=white" alt="PastelPages Project"/>
-</a>
-
-- Developed a Spring Boot web application for creating customizable digital scrapbooks.
-- Implemented a drag-and-drop editor with image uploads and sticker placement.
-- Used an H2 database for persistent data storage.
 
 ---
 
@@ -158,13 +119,6 @@ February 2026 – August 2026
 
 ---
 
-<h3>📜 Certifications & Learning</h3>
-
-- **IBM AI Engineering Professional Certificate** – Coursera *(In Progress)*
-- **Machine Learning with Python** – IBM / Coursera *(Completed)*
-
----
-
 <h3>🙋 About Me</h3>
 
 🌱 Always learning and exploring new technologies, especially in Data, AI, and Machine Learning.<br>
@@ -188,7 +142,6 @@ February 2026 – August 2026
 
 ---
 
-<h3 align="center">💜 Thanks for visiting my profile!</h3>
 
 <p align="center">
   <i>Learning, creating, and growing one project at a time.</i>
