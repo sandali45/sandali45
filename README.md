@@ -119,6 +119,13 @@ NSBM Green University | October 2022 – December 2026
 
 ---
 
+<h3>📜 Certifications & Learning</h3>
+
+- **IBM AI Engineering Professional Certificate** – Coursera *(In Progress)*
+- **Machine Learning with Python** – IBM / Coursera *(Completed)*
+
+---
+
 <h3>🙋 About Me</h3>
 
 🌱 Always learning and exploring new technologies, especially in Data, AI, and Machine Learning.<br>
@@ -142,6 +149,7 @@ NSBM Green University | October 2022 – December 2026
 
 ---
 
+<h3 align="center">💜 </h3>
 
 <p align="center">
   <i>Learning, creating, and growing one project at a time.</i>
