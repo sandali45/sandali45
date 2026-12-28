@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.svg" width="1000" alt="Imalsha Sandali: Data, AI and Machine Learning"/>
+</p>
 <div align="center">
 
   <a href="https://git.io/typing-svg">
@@ -13,9 +16,7 @@
     I enjoy exploring new technologies, solving problems, and turning ideas into meaningful projects.
   </strong>
 </p>
-<p align="center">
-  <img src="banner.svg" width="600" alt="Imalsha Sandali: Data, AI and Machine Learning"/>
-</p>
+
 <br>
 
 <h3 align="center">🌐 Quick Links</h3>
