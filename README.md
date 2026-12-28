@@ -72,7 +72,7 @@ NSBM Green University | October 2022 – December 2026
 
 <h4>Programming Languages</h4>
 
-[![Languages](https://skillicons.dev/icons?i=py,java,js,r,postgresql)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=py,java,js,r)](https://skillicons.dev)
 
 
 <h4>📊 Data Analysis & Visualization</h4>
@@ -106,7 +106,7 @@ NSBM Green University | October 2022 – December 2026
 
 <h4>⚙️ Tools & Platforms</h4>
 
-[![Tools](https://skillicons.dev/icons?i=git,github,aws,vscode,pycharm,postman)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=git,github,aws,azure,vscode,pycharm,docker,postman,arduino,figma,flutter,notion,pycharm,unity,visualstudio,)](https://skillicons.dev)
 
 <p>
   <img src="https://img.shields.io/badge/Jupyter-8B7CF6?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
