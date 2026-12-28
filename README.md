@@ -77,7 +77,13 @@ NSBM Green University | October 2022 – December 2026
 
 <h4>📊 Data Analysis & Visualization</h4>
 
-[![Data Analysis](https://skillicons.dev/icons?i=pandas,numpy,excel,powerbi)](https://skillicons.dev)
+<p>
+  <img src="https://img.shields.io/badge/Pandas-8B7CF6?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-A78BFA?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Excel-8B7CF6?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+  <img src="https://img.shields.io/badge/Power_BI-A78BFA?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/Matplotlib-8B7CF6?style=flat-square" alt="Matplotlib"/>
+</p>
 
 <h4>🤖 Machine Learning & Computer Vision</h4>
 
