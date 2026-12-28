@@ -11,7 +11,7 @@
 
 <p align="leftalign">
   <strong>
-    Computer Science graduate with First Class Honours (GPA: 3.92/4.00) from NSBM Green University.
+    Computer Science graduate with First Class Honours  from NSBM Green University.
     Interested in Data Analytics, Data Engineering, Artificial Intelligence, and building practical technology solutions.
     I enjoy exploring new technologies, solving problems, and turning ideas into meaningful projects.
   </strong>
