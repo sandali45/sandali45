@@ -99,18 +99,10 @@ NSBM Green University | October 2022 – December 2026
 
 [![Backend](https://skillicons.dev/icons?i=postgres,redis,nodejs,react,spring,flask)](https://skillicons.dev)
 
-<p>
-  <img src="https://img.shields.io/badge/REST_APIs-8B7CF6?style=flat-square" alt="REST APIs"/>
-  <img src="https://img.shields.io/badge/BullMQ-A78BFA?style=flat-square" alt="BullMQ"/>
-</p>
-
 <h4>⚙️ Tools & Platforms</h4>
 
 [![Tools](https://skillicons.dev/icons?i=git,github,aws,azure,vscode,pycharm,docker,postman,arduino,figma,flutter,notion,pycharm,unity,visualstudio,)](https://skillicons.dev)
 
-<p>
-  <img src="https://img.shields.io/badge/Jupyter-8B7CF6?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
-</p>
 
 ---
 
