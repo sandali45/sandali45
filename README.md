@@ -13,7 +13,9 @@
     I enjoy exploring new technologies, solving problems, and turning ideas into meaningful projects.
   </strong>
 </p>
-
+<p align="center">
+  <img src="banner.svg" width="600" alt="Imalsha Sandali: Data, AI and Machine Learning"/>
+</p>
 <br>
 
 <h3 align="center">🌐 Quick Links</h3>
