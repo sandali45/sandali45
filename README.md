@@ -53,10 +53,12 @@ NSBM Green University | October 2022 – December 2026
 
 <strong>Final Year Research Project</strong><br>
 
-<img src="https://img.shields.io/badge/Python-8B7CF6?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/PyTorch-A78BFA?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/CNN-9B8AEF?style=flat-square" alt="CNN"/>
-<img src="https://img.shields.io/badge/MNIST-CBBDF2?style=flat-square" alt="MNIST"/>
+<p>
+  <img src="https://img.shields.io/badge/Python-8B7CF6?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/PyTorch-A78BFA?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/CNN-9B8AEF?style=flat-square" alt="CNN"/>
+  <img src="https://img.shields.io/badge/MNIST-CBBDF2?style=flat-square" alt="MNIST"/>
+</p>
 
 - Developed an adaptive CNN training framework combining spatial attention, loss-based sample prioritization, and phase-aware temporal adaptation.
 - Achieved **99.12% accuracy on MNIST** and reduced test loss by **27.6%**.
