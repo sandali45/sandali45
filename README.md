@@ -72,7 +72,7 @@ NSBM Green University | October 2022 – December 2026
 
 <h4>Programming Languages</h4>
 
-[![Languages](https://skillicons.dev/icons?i=py,java,js,c)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=py,java,js,c,sql,postgresql)](https://skillicons.dev)
 
 <p>
   <img src="https://img.shields.io/badge/SQL-8B7CF6?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
