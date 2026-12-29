@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" width="1000" alt="Imalsha Sandali: Data, AI and Machine Learning"/>
+  <img src="bannersvg.svg" width="1000" alt="Imalsha Sandali: Data, AI and Machine Learning"/>
 </p>
 <div align="center">
 
