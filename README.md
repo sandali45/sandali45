@@ -40,8 +40,7 @@
 <strong>BSc (Honours) in Computer Science</strong><br>
 NSBM Green University | October 2022 – December 2026
 
-- First Class Honours
-- GPA: 3.92 / 4.00
+- First Class Honours | GPA: 3.92 / 4.00
 
 <strong>Relevant Coursework:</strong> Statistics for Computing, Artificial Intelligence, Algorithms and Complexity, Database Management Systems.
 
